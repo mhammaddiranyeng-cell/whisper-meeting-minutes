@@ -1,0 +1,92 @@
+{
+  "title": "Weekly Sync En",
+  "date": "2026-12-01",
+  "language": "en",
+  "engine": "offline",
+  "summary": [
+    "Rana: The YOLOv8n model is at 91 percent mAP on the new river dataset, but plastic bottles under shade are still confused with cans.",
+    "Mhammad: We decided to keep the Raspberry Pi 4 and not move to a Jetson for the pilot, the power budget matters more.",
+    "Mhammad: Let's go with MQTT over the municipality Wi-Fi for telemetry, with a 4G fallback."
+  ],
+  "topics": [
+    "pilot",
+    "municipality",
+    "site",
+    "sorting",
+    "river",
+    "float"
+  ],
+  "decisions": [
+    {
+      "text": "We decided to keep the Raspberry Pi 4 and not move to a Jetson for the pilot, the power budget matters more.",
+      "speaker": "Mhammad",
+      "timestamp": "00:01:31"
+    },
+    {
+      "text": "Let's go with MQTT over the municipality Wi-Fi for telemetry, with a 4G fallback.",
+      "speaker": "Mhammad",
+      "timestamp": "00:02:22"
+    }
+  ],
+  "action_items": [
+    {
+      "owner": "Rana",
+      "task": "Collect 300 more shaded images from the river bank",
+      "due": "2026-12-04",
+      "due_text": "by Friday",
+      "timestamp": "00:00:44"
+    },
+    {
+      "owner": "Karim",
+      "task": "Add a debounce timer to the float switch rung before the site visit",
+      "due": "2026-12-02",
+      "due_text": "by Wednesday",
+      "timestamp": "00:01:12"
+    },
+    {
+      "owner": "Mhammad",
+      "task": "Send the solar spec and the site checklist",
+      "due": "2026-12-02",
+      "due_text": "tomorrow",
+      "timestamp": "00:01:47"
+    },
+    {
+      "owner": "Karim",
+      "task": "Update the wiring diagram in the report",
+      "due": "2026-12-10",
+      "due_text": "10 December",
+      "timestamp": "00:02:35"
+    }
+  ],
+  "risks": [
+    {
+      "text": "The YOLOv8n model is at 91 percent mAP on the new river dataset, but plastic bottles under shade are still confused with cans.",
+      "speaker": "Rana",
+      "timestamp": "00:00:15"
+    },
+    {
+      "text": "That is a risk for the pilot.",
+      "speaker": "Mhammad",
+      "timestamp": "00:00:31"
+    },
+    {
+      "text": "One concern is the float switch on the sump, it chattered twice during the test run.",
+      "speaker": "Karim",
+      "timestamp": "00:00:58"
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "We still don't know who pays for the RS-485 cabling on site, that is an open question.",
+      "speaker": "Karim",
+      "timestamp": "00:02:10"
+    }
+  ],
+  "attendees": {
+    "Mhammad": 78.4,
+    "Rana": 51.0,
+    "Karim": 37.0
+  },
+  "duration": 166.4,
+  "warnings": []
+}

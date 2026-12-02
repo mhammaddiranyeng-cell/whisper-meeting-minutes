@@ -1,0 +1,2 @@
+# Optional: real speech-to-text. Not needed for the sample transcripts or the tests.
+faster-whisper>=1.0

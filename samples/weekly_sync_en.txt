@@ -1,0 +1,15 @@
+# RiverExtract deployment sync, English
+[00:00:04] Mhammad: Okay, let's start. Main topic today is the Chtoura pilot and the conveyor sorting accuracy.
+[00:00:15] Rana: The YOLOv8n model is at 91 percent mAP on the new river dataset, but plastic bottles under shade are still confused with cans.
+[00:00:31] Mhammad: That is a risk for the pilot. The municipality will judge us on the first week of sorting.
+[00:00:44] Rana: I'll collect 300 more shaded images from the river bank by Friday.
+[00:00:58] Karim: The PLC side is fine. One concern is the float switch on the sump, it chattered twice during the test run.
+[00:01:12] Mhammad: Karim, can you add a debounce timer to the float switch rung before the site visit?
+[00:01:20] Karim: Sure, I will do it by Wednesday.
+[00:01:31] Mhammad: Good. We decided to keep the Raspberry Pi 4 and not move to a Jetson for the pilot, the power budget matters more.
+[00:01:47] Rana: Agreed. Could you also send the solar panel spec to the municipality engineer?
+[00:01:55] Mhammad: Yes, I will send the solar spec and the site checklist tomorrow.
+[00:02:10] Karim: We still don't know who pays for the RS-485 cabling on site, that is an open question.
+[00:02:22] Mhammad: Let's go with MQTT over the municipality Wi-Fi for telemetry, with a 4G fallback.
+[00:02:35] Rana: Action item: Karim to update the wiring diagram in the report by 10 December.
+[00:02:48] Mhammad: Thanks everyone, next sync next week.
